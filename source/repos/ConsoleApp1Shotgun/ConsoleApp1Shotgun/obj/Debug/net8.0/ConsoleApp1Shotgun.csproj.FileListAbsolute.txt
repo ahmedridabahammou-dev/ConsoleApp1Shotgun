@@ -1,0 +1,14 @@
+C:\Users\lenov\source\repos\ConsoleApp1Shotgun\ConsoleApp1Shotgun\obj\Debug\net8.0\ConsoleApp1Shotgun.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lenov\source\repos\ConsoleApp1Shotgun\ConsoleApp1Shotgun\obj\Debug\net8.0\ConsoleApp1Shotgun.AssemblyInfoInputs.cache
+C:\Users\lenov\source\repos\ConsoleApp1Shotgun\ConsoleApp1Shotgun\obj\Debug\net8.0\ConsoleApp1Shotgun.AssemblyInfo.cs
+C:\Users\lenov\source\repos\ConsoleApp1Shotgun\ConsoleApp1Shotgun\obj\Debug\net8.0\ConsoleApp1Shotgun.csproj.CoreCompileInputs.cache
+C:\Users\lenov\source\repos\ConsoleApp1Shotgun\ConsoleApp1Shotgun\bin\Debug\net8.0\ConsoleApp1Shotgun.exe
+C:\Users\lenov\source\repos\ConsoleApp1Shotgun\ConsoleApp1Shotgun\bin\Debug\net8.0\ConsoleApp1Shotgun.deps.json
+C:\Users\lenov\source\repos\ConsoleApp1Shotgun\ConsoleApp1Shotgun\bin\Debug\net8.0\ConsoleApp1Shotgun.runtimeconfig.json
+C:\Users\lenov\source\repos\ConsoleApp1Shotgun\ConsoleApp1Shotgun\bin\Debug\net8.0\ConsoleApp1Shotgun.dll
+C:\Users\lenov\source\repos\ConsoleApp1Shotgun\ConsoleApp1Shotgun\bin\Debug\net8.0\ConsoleApp1Shotgun.pdb
+C:\Users\lenov\source\repos\ConsoleApp1Shotgun\ConsoleApp1Shotgun\obj\Debug\net8.0\ConsoleApp1Shotgun.dll
+C:\Users\lenov\source\repos\ConsoleApp1Shotgun\ConsoleApp1Shotgun\obj\Debug\net8.0\refint\ConsoleApp1Shotgun.dll
+C:\Users\lenov\source\repos\ConsoleApp1Shotgun\ConsoleApp1Shotgun\obj\Debug\net8.0\ConsoleApp1Shotgun.pdb
+C:\Users\lenov\source\repos\ConsoleApp1Shotgun\ConsoleApp1Shotgun\obj\Debug\net8.0\ConsoleApp1Shotgun.genruntimeconfig.cache
+C:\Users\lenov\source\repos\ConsoleApp1Shotgun\ConsoleApp1Shotgun\obj\Debug\net8.0\ref\ConsoleApp1Shotgun.dll
